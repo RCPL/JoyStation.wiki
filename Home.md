@@ -1,6 +1,6 @@
 Welcome to the JoyStation wiki!
 
-!["The Moodometer"][moodometer]
+[[/images/moodometer.jpg|The Moodometer]]
 
 ## Runs on Google Analytics
 Use the analytics software you're already used to. JoyStation takes advantage of Google Analytics Events. Instead of tracking traffic, how about tracking how people feel?
@@ -24,5 +24,3 @@ JoyStation is the first of many open source projects started by Richland Library
 1. Make a Google Analytics Account, make a new project, and get your tracking key
 2. Get your hands on an old iPad 2, and open the web address http://rcpl.github.io/JoyStation/
 3. Add the web page to your home screen & re-open it
-
-[moodometer]: /images/moodometer.jpg
