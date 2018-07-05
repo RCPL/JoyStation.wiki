@@ -17,7 +17,7 @@ The value of each joy entry is averaged over the course of each hour, day, week,
 - 100 happy
 - 200 blissfull
 
-[[/images/analytics-avg-value.jpg|Events > Avg. Value]]
+[[/images/analytics-avg-value.png|Events > Avg. Value]]
 To view those stats, navigate to **Behavior > Events > Top Events** and access the **Event's average value**
 
 
